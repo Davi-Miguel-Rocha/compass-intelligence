@@ -234,7 +234,7 @@ A construção prioriza a separação de responsabilidades, integração com ser
 ---
 <img width="1902" height="1022" alt="image" src="https://github.com/user-attachments/assets/d8dcc6c8-9597-44eb-bea1-f8542ba36eed" />
 ---
-<img width="1682" height="912" alt="image" src="https://github.com/user-attachments/assets/2b7d148c-9716-466d-bd1d-28b373a20a15" />
+<img width="1868" height="1022" alt="image" src="https://github.com/user-attachments/assets/e068d782-0513-454b-8b78-8050e82ebe50" />
 
 ---
 
