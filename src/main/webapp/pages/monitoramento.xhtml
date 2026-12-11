@@ -133,15 +133,10 @@
 
         <p> Código: #{cotacao.moedaBase.codigo}</p>
 
-        <h1>
-            US$ <h:outputText value="#{cotacao.taxa}">
+            <h1>
+                US$  #{monitoramentoBean.formatarTaxa(cotacao.taxa)}
 
-            <f:convertNumber minFractionDigits="2" maxFractionDigits="2" locale="pt_BR"/>
-
-            </h:outputText>
-
-        </h1>
-
+            </h1>
         <p>Data: #{cotacao.data} </p>
 
         </p:panel>
