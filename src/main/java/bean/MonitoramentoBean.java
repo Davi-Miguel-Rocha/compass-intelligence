@@ -10,6 +10,7 @@ import service.CotacaoService;
 import service.MoedaService;
 
 import java.io.Serializable;
+import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -51,6 +52,18 @@ public class MonitoramentoBean implements Serializable {
 
     public List<Cotacao> getCotacoes() {
         return cotacoes;
+    }
+
+    public String formatarTaxa(BigDecimal taxa) {
+
+        if (taxa.compareTo(new BigDecimal("0.99")) < 0) {
+            return taxa.stripTrailingZeros().toPlainString()
+                    .replace(".", ",");
+        }
+
+        return taxa.setScale(2, java.math.RoundingMode.HALF_UP)
+                .toPlainString()
+                .replace(".", ",");
     }
 
 
